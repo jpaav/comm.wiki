@@ -1,3 +1,4 @@
+# Security
 This project was designed with security in mind. It has, however, not been pen tested by anyone knowledgeable in the field. A few quick ways in which this project accomplishes the goal of information security:
 
 * Uses Django's build in frameworks
@@ -16,7 +17,8 @@ This project was designed with security in mind. It has, however, not been pen t
   * Prior to this users have no access to organization information or logs
 * If user is not logged on, only the login page is accessible
 * Some pages are limited to only owner access (ie resident and tag management and the join url generator)
-* _Future feature: Organization owner will be able to unapprove members and revoke access and easily reinstate it_
+* Organization owner can unapprove and reapprove members, immediately revoking or giving access to logs and organization information
+* Organization owner can remove unapproved users _completely_ requiring them to get a brand new join link before showing up on the owner's screen again
 * Production server hosted on [Heroku](https://comm-web.herokuapp.com)
-  * Secret Key and Email Passwords are environment variables
+  * Secret Key and Email Passwords are environment variables stored on the server
   * All of Heroku's built in [security features](https://www.heroku.com/policy/security)
