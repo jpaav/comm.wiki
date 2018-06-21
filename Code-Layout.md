@@ -20,6 +20,10 @@ member: any User object that has been approved by an Org owner. This User is onl
 
 unapproved: any User object that has requested to join an Org but has not yet been approved. This User has **no** ability to see or manipulate the Org beyond seeing the org name and description.
 
+## Flowchart
+
+![Flowchart](https://i.imgur.com/Cs0nXHT.png)
+
 ## Accounts
 * _Does not_ handle login/logout which is handled by the auth_view builtin Django app
 * Handles user profile
