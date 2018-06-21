@@ -1,1 +1,1 @@
-This is the launch page for users.
+# [Tutorial](https://github.com/jpaav/comm/wiki/User-Tutorial)
